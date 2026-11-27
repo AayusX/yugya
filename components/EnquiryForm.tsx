@@ -8,6 +8,7 @@ const SERVICE_OPTIONS = [
   { value: "Linux Server Setup & VPS Hardening", label: "Linux server setup & VPS hardening" },
   { value: "Domain Registration & DNS Guidance", label: "Domain registration & DNS guidance" },
   { value: "Business Automation & Scripting", label: "Business automation & scripting" },
+  { value: "AI Agents & Workflow Automation", label: "AI agents & workflow automation" },
   { value: "Ongoing Technical Maintenance", label: "Ongoing technical maintenance" },
   { value: "General Technical Consultation", label: "General technical consultation" },
 ];

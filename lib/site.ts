@@ -24,6 +24,7 @@ export const SERVICE_LINKS = [
   { href: "/services/#server-infrastructure", label: "Linux VPS & deployment" },
   { href: "/services/#domain-dns", label: "Domain & DNS guidance" },
   { href: "/services/#automation", label: "Business automation" },
+  { href: "/services/#ai-agents", label: "AI agents & workflows" },
   { href: "/services/#maintenance", label: "Ongoing maintenance" },
 ];
 

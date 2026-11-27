@@ -47,6 +47,7 @@ export default function SiteFooter() {
               <li><Link href="/about/#approach">Company purpose</Link></li>
               <li><Link href="/about/#principles">Core principles</Link></li>
               <li><Link href="/work/">Projects &amp; builds</Link></li>
+              <li><Link href="/onboarding/">Client onboarding</Link></li>
               <li><Link href="/contact/">Contact</Link></li>
             </ul>
           </div>
