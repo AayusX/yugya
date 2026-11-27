@@ -4,23 +4,23 @@ import { pageMetadata } from "@/lib/metadata";
 import { faqPageNode, type FaqItem } from "@/lib/schema";
 import { SITE_EMAIL, SITE_LOCATION } from "@/lib/site";
 
-const ONBOARDING_TITLE = "Client Onboarding & 15% NGO/Gov Discount — Yugya";
+const ONBOARDING_TITLE = "Client Onboarding & 15% NGO, Hospital & Gov Discount — Yugya";
 const ONBOARDING_DESCRIPTION =
-  "Start your project with Yugya. Transparent onboarding steps, 100% client ownership perks, direct studio contact, and a 15% discount for NGOs and government-related work.";
+  "Start your project with Yugya. Transparent onboarding steps, 100% client ownership perks, direct studio contact, and a 15% discount for NGOs, hospitals, and government-related work.";
 
 export const metadata = pageMetadata({
   title: ONBOARDING_TITLE,
   description: ONBOARDING_DESCRIPTION,
   path: "/onboarding/",
   ogDescription:
-    "How we onboard new clients, perks of working with Yugya, and our 15% discount for NGOs and government-related projects.",
+    "How we onboard new clients, perks of working with Yugya, and our 15% discount for NGOs, hospitals, and government-related projects.",
 });
 
 const ONBOARDING_FAQS: FaqItem[] = [
   {
-    question: "Who qualifies for the 15% NGO and government discount?",
+    question: "Who qualifies for the 15% NGO, hospital, and government discount?",
     answer:
-      "Registered NGOs, non-profits, community organizations, public schools, municipalities, and government-affiliated programs in Nepal qualify for a flat 15% discount on itemized project quotes.",
+      "Registered NGOs, non-profits, community organizations, hospitals, clinics, public schools, municipalities, and government-affiliated programs in Nepal qualify for a flat 15% discount on itemized project quotes.",
   },
   {
     question: "Do we keep ownership of our domain, code, and hosting?",
@@ -69,9 +69,9 @@ export default function OnboardingPage() {
                   written scopes and zero vendor lock-in.
                 </p>
                 <p className="page-note">
-                  Registered NGOs, non-profits, and government-related projects receive an automatic{" "}
-                  <strong>15% discount</strong> across web development, AI agents, server setup, and
-                  maintenance.
+                  Registered NGOs, hospitals, non-profits, and government-related projects receive
+                  an automatic <strong>15% discount</strong> across web development, AI agents,
+                  server setup, and maintenance.
                 </p>
               </div>
 
@@ -92,7 +92,7 @@ export default function OnboardingPage() {
                   </li>
                   <li>
                     <span className="num">04</span>
-                    <a href="#ngo-gov-discount">15% NGO &amp; Gov discount</a>
+                    <a href="#ngo-gov-discount">15% NGO, Hospital &amp; Gov discount</a>
                   </li>
                 </ul>
               </div>
@@ -110,11 +110,14 @@ export default function OnboardingPage() {
             <div className="cta-grid">
               <div className="cta">
                 <span className="hero-kicker">Public &amp; social impact</span>
-                <h2 id="discount-title">15% discount for NGOs &amp; government-related work.</h2>
+                <h2 id="discount-title">
+                  15% discount for NGOs, hospitals &amp; government-related work.
+                </h2>
                 <p>
-                  We support public-interest initiatives across Nepal. Registered NGOs, community
-                  organizations, public schools, municipalities, and government-affiliated programs
-                  receive a flat <strong>15% discount</strong> on our itemized project quotes.
+                  We support public-interest and healthcare initiatives across Nepal. Registered
+                  NGOs, hospitals and clinics, community organizations, public schools,
+                  municipalities, and government-affiliated programs receive a flat{" "}
+                  <strong>15% discount</strong> on our itemized project quotes.
                 </p>
                 <div className="hero-actions">
                   <a className="btn btn-primary" href="#kickoff-form">
@@ -225,10 +228,11 @@ export default function OnboardingPage() {
                 <span className="num" aria-hidden="true">
                   06
                 </span>
-                <h3>15% off for NGOs &amp; civic bodies</h3>
+                <h3>15% off for NGOs, hospitals &amp; civic bodies</h3>
                 <p>
-                  Verified non-profits, community organizations, and government-related projects
-                  automatically qualify for our 15% social-impact discount.
+                  Verified non-profits, hospitals and healthcare clinics, community organizations, and
+                  government-related projects automatically qualify for our 15% social-impact
+                  discount.
                 </p>
               </article>
             </div>
@@ -320,8 +324,8 @@ export default function OnboardingPage() {
                     </span>
                     <span>
                       <strong>Organization &amp; sector:</strong> Let us know if you are an NGO,
-                      school, municipal office, or business so we apply the 15% discount if
-                      eligible.
+                      hospital/clinic, school, municipal office, or business so we apply the 15%
+                      discount if eligible.
                     </span>
                   </li>
                   <li>
@@ -362,9 +366,9 @@ export default function OnboardingPage() {
                 </p>
 
                 <div className="form-note">
-                  <strong>NGO &amp; Government Discount:</strong> Mention in your description if you
-                  are a registered NGO or government-related body to receive the{" "}
-                  <strong>15% discount</strong> on your itemized quote.
+                  <strong>NGO, Hospital &amp; Government Discount:</strong> Mention in your
+                  description if you are a registered NGO, hospital/clinic, or government-related
+                  body to receive the <strong>15% discount</strong> on your itemized quote.
                 </div>
 
                 <EnquiryForm />
