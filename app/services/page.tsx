@@ -79,6 +79,7 @@ export default function ServicesPage() {
                 <li><a href="#domain-dns"><span className="num">03</span>Domain &amp; web address</a></li>
                 <li><a href="#automation"><span className="num">04</span>Automation &amp; AI</a></li>
                 <li><a href="#maintenance"><span className="num">05</span>Maintenance</a></li>
+                <li><a href="#ai-agents"><span className="num">06</span>AI agents</a></li>
               </ul>
               <p className="service-note" style={{ display: "block", border: 0, paddingTop: "1.25rem" }}>
                 <Link className="text-link" href="/contact/">
@@ -401,6 +402,57 @@ export default function ServicesPage() {
                   </Link>
                 </div>
               </article>
+
+              <article className="service reveal" id="ai-agents">
+                <div className="service-head">
+                  <span className="num" aria-hidden="true">06</span>
+                  <div>
+                    <h2>AI agents &amp; workflow automation</h2>
+                    <span className="service-status">Scoped engagement</span>
+                  </div>
+                </div>
+                <ServiceDiagramFigure
+                  variant="automation"
+                  caption="AI agent & tool-calling workflow"
+                  note="Grounded in your own documents with human oversight"
+                />
+                <div className="service-body">
+                  <div>
+                    <h3>What it is &amp; who needs it</h3>
+                    <p>
+                      Custom AI assistants and task-oriented AI agents built for schools, clinics,
+                      NGOs, and local businesses. They answer visitor questions from your own
+                      documents, triage enquiries, and automate repetitive multi-step workflows.
+                    </p>
+                    <h3>The problem it solves</h3>
+                    <p>
+                      Teams spend hours answering the same admission, booking, or status questions
+                      manually. A scoped AI agent handles routine enquiries accurately and hands
+                      complex cases to your staff.
+                    </p>
+                  </div>
+                  <div>
+                    <h3>What the deliverable includes</h3>
+                    <ul className="deliverables">
+                      <li>Knowledge base setup from your website, PDFs, notices, and FAQs</li>
+                      <li>Web chat widget or internal assistant UI with clear citations</li>
+                      <li>Tool integrations (email drafts, booking links, or webhook handoff)</li>
+                      <li>Guardrails, rate limits, and logging so responses stay predictable</li>
+                      <li>Deployment under your own API keys and infrastructure</li>
+                    </ul>
+                  </div>
+                </div>
+                <div className="service-note">
+                  <p>
+                    <strong>After delivery:</strong> You retain full control over your prompts,
+                    knowledge base, and API provider account, with documentation on updating
+                    documents anytime.
+                  </p>
+                  <Link className="text-link" href="/contact/?service=ai">
+                    Enquire about AI agents <span className="arrow" aria-hidden="true">↗</span>
+                  </Link>
+                </div>
+              </article>
             </div>
           </div>
         </div>
@@ -550,6 +602,11 @@ export default function ServicesPage() {
                   <td><strong>Custom automation &amp; scripts</strong></td>
                   <td><span className="status status-scoped">Scoped engagement</span></td>
                   <td>Requires discovery review to assess input data sources, API constraints, and error scenarios.</td>
+                </tr>
+                <tr>
+                  <td><strong>AI agents &amp; workflow assistants</strong></td>
+                  <td><span className="status status-scoped">Scoped engagement</span></td>
+                  <td>Custom knowledge-grounded AI agents, enquiry triage, and tool integrations under your own API keys.</td>
                 </tr>
                 <tr>
                   <td><strong>Shared cPanel hosting reselling</strong></td>

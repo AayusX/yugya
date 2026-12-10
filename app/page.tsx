@@ -248,6 +248,15 @@ export default function HomePage() {
               </p>
               <span className="arrow" aria-hidden="true">↗</span>
             </Link>
+            <Link className="capability-row reveal" href="/services/#ai-agents">
+              <span className="num">06</span>
+              <h3>AI agents &amp; workflows</h3>
+              <p>
+                Custom AI assistants, document Q&amp;A, and tool-connected agents tailored for
+                support, admissions, and internal operations.
+              </p>
+              <span className="arrow" aria-hidden="true">↗</span>
+            </Link>
           </div>
         </div>
       </section>
